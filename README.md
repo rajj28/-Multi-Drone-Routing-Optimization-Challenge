@@ -300,9 +300,9 @@ MIT License - Feel free to use this code for learning and competition purposes.
 ## 👨‍💻 Author
 
 **Your Name**
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- LinkedIn: [Your Profile](https://www.linkedin.com/in/ruturaj29/)
+- GitHub: [@yourusername](https://github.com/rajj28)
+- Email: ruturajsonkamble29@gmail.com
 
 ---
 

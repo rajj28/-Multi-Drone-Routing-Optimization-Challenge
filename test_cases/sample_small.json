@@ -1,0 +1,27 @@
+{
+  "map_size": [500, 500],
+  "drones": [
+    {"id": "drone_1", "max_payload": 1.0},
+    {"id": "drone_2", "max_payload": 1.0}
+  ],
+  "deliveries": [
+    {"id": "d1", "x": 100, "y": 100, "weight": 0.3, "deadline": 500},
+    {"id": "d2", "x": 400, "y": 100, "weight": 0.2, "deadline": 600},
+    {"id": "d3", "x": 100, "y": 400, "weight": 0.4, "deadline": 700},
+    {"id": "d4", "x": 400, "y": 400, "weight": 0.3, "deadline": 800},
+    {"id": "d5", "x": 250, "y": 250, "weight": 0.5, "deadline": 900}
+  ],
+  "no_fly_zones": [
+    {
+      "shape": "circle",
+      "center": [250, 250],
+      "radius": 30,
+      "T_start": 0,
+      "T_end": 300
+    }
+  ],
+  "charging_stations": [
+    {"x": 100, "y": 100},
+    {"x": 400, "y": 400}
+  ]
+}

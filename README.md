@@ -300,8 +300,8 @@ MIT License - Feel free to use this code for learning and competition purposes.
 ## 👨‍💻 Author
 
 **Your Name**
-- LinkedIn: [Your Profile](https://www.linkedin.com/in/ruturaj29/)
-- GitHub: [@yourusername](https://github.com/rajj28)
+- LinkedIn: [linkldn](https://www.linkedin.com/in/ruturaj29/)
+- GitHub: [@rajj28](https://github.com/rajj28)
 - Email: ruturajsonkamble29@gmail.com
 
 ---
